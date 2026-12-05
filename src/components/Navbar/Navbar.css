@@ -3,7 +3,10 @@
   padding: 20px 6%;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   position: fixed;
+  top: 0;
+  left: 0;
   font-size: 14px;
   color: #e5e5e5;
   background-image: linear-gradient(
@@ -11,7 +14,7 @@
     rgba(0, 0, 0, 0.7) 10%,
     transparent
   );
-  z-index: 1;
+  z-index: 10;
 }
 .navbar-left {
   display: flex;
@@ -20,6 +23,7 @@
 }
 .navbar-left img {
   width: 90px;
+  height: auto;
 }
 .navbar-left ul {
   display: flex;
@@ -36,11 +40,13 @@
 }
 .navbar-right .icons {
   width: 20px;
+  height: 20px;
   cursor: pointer;
 }
 .navbar-right .profile {
   border-radius: 4px;
   width: 35px;
+  height: 35px;
 }
 .navbar-profile {
   display: flex;
@@ -55,17 +61,22 @@
   right: 0;
   width: max-content;
   background: #191919;
-  padding: 18px 22px;
+  padding: 14px 18px;
   border-radius: 2px;
-  text-decoration: underline;
-  z-index: 1;
+  z-index: 11;
   display: none;
 }
-.navbar .dropdown p {
+.navbar .dropdown-btn {
+  background: transparent;
+  border: 0;
+  color: #ffffff;
   font-size: 13px;
+  font-family: inherit;
+  text-decoration: underline;
   cursor: pointer;
 }
-.navbar-profile:hover .dropdown {
+.navbar-profile:hover .dropdown,
+.navbar-profile:focus-within .dropdown {
   display: block;
 }
 
@@ -80,20 +91,28 @@
 }
 @media (max-width: 800px) {
   .navbar {
-    padding: 20px 4%;
+    padding: 16px 4%;
   }
   .navbar-left ul {
     display: none;
   }
-  .navbar img {
-    height: 25px;
+  .navbar-left img {
+    width: auto;
+    height: 24px;
+  }
+  .navbar-right .profile {
+    width: 30px;
+    height: 30px;
   }
 }
-@media (max-width: 500) {
-  .navbar img {
+@media (max-width: 500px) {
+  .navbar-left img {
     height: 20px;
   }
+  .navbar-kids {
+    display: none;
+  }
   .navbar-right {
-    gap: 10px;
+    gap: 12px;
   }
 }

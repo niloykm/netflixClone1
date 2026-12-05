@@ -14,7 +14,7 @@
 }
 .footer ul {
   display: grid;
-  grid-template-columns: auto auto auto auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 15px;
   margin-bottom: 30px;
   list-style-type: none;
@@ -28,7 +28,7 @@
     width: 25px;
   }
   .footer ul {
-    grid-template-columns: auto auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
     font-size: 14px;
   }

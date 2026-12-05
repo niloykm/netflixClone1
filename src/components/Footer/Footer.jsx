@@ -6,22 +6,39 @@ import "./Footer.css";
 
 const Footer = () => {
   return (
-    <div className="footer">
+    <footer className="footer">
       <div className="footer-icons">
-        <a href="https://github.com/niloydiu/" target="_blank">
-          <img src={github_icon} alt="Github Icon" />
+        <a
+          href="https://github.com/niloykm"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
+        >
+          <img src={github_icon} alt="GitHub" />
         </a>
         <a
           href="https://www.linkedin.com/in/niloykumarmohonta000/"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn profile"
         >
-          <img src={linkedin_icon} alt="Instagram Icon" />
+          <img src={linkedin_icon} alt="LinkedIn" />
         </a>
-        <a href="https://niloykm.vercel.app/" target="_blank">
-          <img src={ntp} alt="N Icon" className="ntp" />
+        <a
+          href="https://niloykm.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Portfolio website"
+        >
+          <img src={ntp} alt="Niloy Portfolio" className="ntp" />
         </a>
-        <a href="https://www.facebook.com/niloykumarmohonta000" target="_blank">
-          <img src={facebook_icon} alt="Facebook Icon" />
+        <a
+          href="https://www.facebook.com/niloykumarmohonta000"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Facebook profile"
+        >
+          <img src={facebook_icon} alt="Facebook" />
         </a>
       </div>
       <ul>
@@ -38,7 +55,7 @@ const Footer = () => {
         <li>Contact Us</li>
       </ul>
       <p className="copyright-text">&copy; 1997-2025 Netflix, Inc.</p>
-    </div>
+    </footer>
   );
 };
 
